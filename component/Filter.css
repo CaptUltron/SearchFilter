@@ -1,0 +1,69 @@
+body {
+    background: #FFEBD3;
+}
+
+.card {
+    border-radius: 12px;
+    transition: all 0.25s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+    background-color: #BBF1D2;
+    border-bottom: 1px solid #ececec;
+    padding: 1rem 1.25rem;
+}
+
+.form-label {
+    color: #60241E;
+}
+
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.table th {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.table td,
+.table th {
+    padding: 0.9rem 1rem;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+/* React Select */
+.select__control {
+    min-height: 42px;
+    border-radius: 8px !important;
+    border-color: #ced4da !important;
+    box-shadow: none !important;
+}
+
+.select__control:hover {
+    border-color: #92003A !important;
+}
+
+.select__menu {
+    z-index: 9999;
+}
+
+/* Mobile */
+@media (max-width: 992px) {
+    .card {
+        margin-bottom: 1rem;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}

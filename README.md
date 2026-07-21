@@ -14,3 +14,6 @@
 <img width="1270" height="545" alt="image" src="https://github.com/user-attachments/assets/449b69ad-aa59-4845-ba3b-cbf346e1f09b" />
 
    
+# Debounce vs Throttling
+
+<img width="1447" height="743" alt="image" src="https://github.com/user-attachments/assets/da723daf-f4ab-4efd-bd24-53783af43922" />
